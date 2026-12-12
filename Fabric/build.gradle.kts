@@ -6,8 +6,6 @@ plugins {
 }
 
 dependencies {
-    // fork of PuzzlesLib in mavenLocal shadows the upstream 26.4.0 jar; ponytail: swap for JitPack once tagged
-    compileOnly(files(System.getProperty("user.home") + "/.m2/repository/fuzs/puzzleslib/puzzleslib-fabric/26.4.0/puzzleslib-fabric-26.4.0.jar"))
     modApi(sharedLibs.fabricapi.fabric)
     modApi(sharedLibs.puzzleslib.fabric)
     compileOnly("mezz.jei:jei-26.4-common-api:32.3.0.7")
