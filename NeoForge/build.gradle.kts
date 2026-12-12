@@ -4,6 +4,6 @@ plugins {
 
 dependencies {
     modApi(sharedLibs.puzzleslib.neoforge)
-    compileOnly(sharedLibs.jeiapi.common)
-    localRuntime(sharedLibs.jei.neoforge)
+    compileOnly("mezz.jei:jei-26.4-common-api:32.3.0.7")
+    localRuntime("mezz.jei:jei-26.4-neoforge:32.3.0.7")
 }
